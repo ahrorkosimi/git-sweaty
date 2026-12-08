@@ -35837,6 +35837,33 @@
       "type": "Ride",
       "url": "https://intervals.icu/activities/i219026440",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 14,
+      "name": "Afternoon Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://intervals.icu/activities/i219762599",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 10,
+      "name": "Morning Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://intervals.icu/activities/i219894617",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://intervals.icu/activities/i219921344",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -64151,6 +64178,24 @@
           "distance": 14804.79,
           "elevation_gain": 135.0,
           "moving_time": 2313.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "i219762599"
+          ],
+          "count": 1,
+          "distance": 11106.69,
+          "elevation_gain": 43.0,
+          "moving_time": 1662.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "i219894617"
+          ],
+          "count": 1,
+          "distance": 26507.96,
+          "elevation_gain": 133.0,
+          "moving_time": 3790.0
         }
       },
       "Run": {
@@ -66074,6 +66119,15 @@
           "distance": 5079.1,
           "elevation_gain": 42.621796,
           "moving_time": 2136.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "i219921344"
+          ],
+          "count": 1,
+          "distance": 5032.54,
+          "elevation_gain": 44.429077,
+          "moving_time": 2371.0
         }
       },
       "Swim": {
@@ -66659,7 +66713,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T03:53:07.278365+00:00",
+  "generated_at": "2026-12-08T14:57:44.395210+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",
