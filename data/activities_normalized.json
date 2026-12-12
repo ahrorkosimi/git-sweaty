@@ -51842,5 +51842,18 @@
     "start_date_local": "2026-12-11T15:38:00",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 5025.95,
+    "elevation_gain": 38.50354,
+    "id": "i221537260",
+    "moving_time": 2235.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T07:59:53",
+    "type": "Run",
+    "year": 2026
   }
 ]
