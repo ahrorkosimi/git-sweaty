@@ -35936,6 +35936,15 @@
       "type": "Run",
       "url": "https://intervals.icu/activities/i223117527",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 13,
+      "name": "Lunch Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://intervals.icu/activities/i223487553",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -64286,6 +64295,15 @@
           "distance": 14065.27,
           "elevation_gain": 83.0,
           "moving_time": 2171.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "i223487553"
+          ],
+          "count": 1,
+          "distance": 25568.66,
+          "elevation_gain": 254.0,
+          "moving_time": 4730.0
         }
       },
       "Run": {
@@ -66849,7 +66867,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:13:29.446250+00:00",
+  "generated_at": "2026-12-16T14:56:46.223161+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",

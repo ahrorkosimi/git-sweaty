@@ -51907,5 +51907,18 @@
     "start_date_local": "2026-12-15T17:37:45",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 25568.66,
+    "elevation_gain": 254.0,
+    "id": "i223487553",
+    "moving_time": 4730.0,
+    "name": "Lunch Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-16T13:39:58",
+    "type": "Ride",
+    "year": 2026
   }
 ]
