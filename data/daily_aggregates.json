@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:38:15.951563+00:00",
+  "generated_at": "2026-12-17T13:59:36.458827+00:00",
   "years": {
     "2017": {
       "HighIntensityIntervalTraining": {
@@ -28357,6 +28357,15 @@
           "distance": 25568.66,
           "elevation_gain": 254.0,
           "moving_time": 4730.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "i223932245"
+          ],
+          "count": 1,
+          "distance": 18026.48,
+          "elevation_gain": 117.0,
+          "moving_time": 3183.0
         }
       },
       "Run": {
@@ -30335,6 +30344,15 @@
           "distance": 22175.9,
           "elevation_gain": 107.31213,
           "moving_time": 7868.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "i224014800"
+          ],
+          "count": 1,
+          "distance": 5243.09,
+          "elevation_gain": 39.647766,
+          "moving_time": 2454.0
         }
       },
       "Swim": {
