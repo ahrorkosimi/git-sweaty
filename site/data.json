@@ -35972,6 +35972,15 @@
       "type": "Ride",
       "url": "https://intervals.icu/activities/i224419722",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 7,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://intervals.icu/activities/i224698767",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -66336,6 +66345,15 @@
           "distance": 5243.09,
           "elevation_gain": 39.647766,
           "moving_time": 2454.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "i224698767"
+          ],
+          "count": 1,
+          "distance": 6209.89,
+          "elevation_gain": 45.639404,
+          "moving_time": 2873.0
         }
       },
       "Swim": {
@@ -66921,7 +66939,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:21:37.546939+00:00",
+  "generated_at": "2026-12-19T09:41:07.532546+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",
