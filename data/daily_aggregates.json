@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:16:31.980397+00:00",
+  "generated_at": "2026-12-21T16:40:20.828497+00:00",
   "years": {
     "2017": {
       "HighIntensityIntervalTraining": {
@@ -30380,6 +30380,15 @@
           "distance": 20194.73,
           "elevation_gain": 155.85669,
           "moving_time": 8676.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "i225893408"
+          ],
+          "count": 1,
+          "distance": 11036.58,
+          "elevation_gain": 106.04645,
+          "moving_time": 3454.0
         }
       },
       "Swim": {
