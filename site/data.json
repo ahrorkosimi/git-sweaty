@@ -36026,6 +36026,15 @@
       "type": "Run",
       "url": "https://intervals.icu/activities/i227281331",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 14,
+      "name": "Afternoon Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://intervals.icu/activities/i227727307",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -64412,6 +64421,15 @@
           "distance": 13630.24,
           "elevation_gain": 143.0,
           "moving_time": 2309.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "i227727307"
+          ],
+          "count": 1,
+          "distance": 11621.65,
+          "elevation_gain": 108.0,
+          "moving_time": 1945.0
         }
       },
       "Run": {
@@ -67029,7 +67047,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T14:32:35.938248+00:00",
+  "generated_at": "2026-12-25T20:19:11.274038+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",
