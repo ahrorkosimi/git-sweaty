@@ -36053,6 +36053,15 @@
       "type": "Run",
       "url": "https://intervals.icu/activities/i227976979",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 11,
+      "name": "Lunch Hike",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://intervals.icu/activities/i228431195",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -63304,6 +63313,15 @@
           "distance": 7620.21,
           "elevation_gain": 504.0,
           "moving_time": 8092.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "i228431195"
+          ],
+          "count": 1,
+          "distance": 3573.58,
+          "elevation_gain": 233.0,
+          "moving_time": 4226.0
         }
       },
       "Ride": {
@@ -67075,7 +67093,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T10:45:25.389243+00:00",
+  "generated_at": "2026-12-27T14:15:22.721204+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",

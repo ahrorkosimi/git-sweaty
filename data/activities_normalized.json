@@ -52076,5 +52076,18 @@
     "start_date_local": "2026-12-26T15:07:49",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 3573.58,
+    "elevation_gain": 233.0,
+    "id": "i228431195",
+    "moving_time": 4226.0,
+    "name": "Lunch Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-27T11:40:14",
+    "type": "Hike",
+    "year": 2026
   }
 ]

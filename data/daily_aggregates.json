@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:45:25.349557+00:00",
+  "generated_at": "2026-12-27T14:15:22.682975+00:00",
   "years": {
     "2017": {
       "HighIntensityIntervalTraining": {
@@ -27249,6 +27249,15 @@
           "distance": 7620.21,
           "elevation_gain": 504.0,
           "moving_time": 8092.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "i228431195"
+          ],
+          "count": 1,
+          "distance": 3573.58,
+          "elevation_gain": 233.0,
+          "moving_time": 4226.0
         }
       },
       "Ride": {
