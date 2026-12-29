@@ -52102,5 +52102,31 @@
     "start_date_local": "2026-12-28T18:18:00",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 20146.81,
+    "elevation_gain": 117.0,
+    "id": "i229353974",
+    "moving_time": 3465.0,
+    "name": "Lunch Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-29T11:30:22",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 5058.32,
+    "elevation_gain": 32.055786,
+    "id": "i229379953",
+    "moving_time": 2447.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T17:14:43",
+    "type": "Run",
+    "year": 2026
   }
 ]

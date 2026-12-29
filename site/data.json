@@ -36071,6 +36071,24 @@
       "type": "Run",
       "url": "https://intervals.icu/activities/i228930935",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 11,
+      "name": "Lunch Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://intervals.icu/activities/i229353974",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://intervals.icu/activities/i229379953",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -64475,6 +64493,15 @@
           "distance": 11621.65,
           "elevation_gain": 108.0,
           "moving_time": 1945.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "i229353974"
+          ],
+          "count": 1,
+          "distance": 20146.81,
+          "elevation_gain": 117.0,
+          "moving_time": 3465.0
         }
       },
       "Run": {
@@ -66526,6 +66553,15 @@
           "distance": 10025.15,
           "elevation_gain": 66.92175,
           "moving_time": 3560.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "i229379953"
+          ],
+          "count": 1,
+          "distance": 5058.32,
+          "elevation_gain": 32.055786,
+          "moving_time": 2447.0
         }
       },
       "Swim": {
@@ -67111,7 +67147,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T11:46:04.965081+00:00",
+  "generated_at": "2026-12-29T15:38:08.640846+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",
