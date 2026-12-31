@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:05:23.093463+00:00",
+  "generated_at": "2026-12-31T21:07:19.211174+00:00",
   "years": {
     "2017": {
       "HighIntensityIntervalTraining": {
@@ -31038,6 +31038,15 @@
           "distance": 350.22,
           "elevation_gain": 11.0,
           "moving_time": 263.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "i230496955"
+          ],
+          "count": 1,
+          "distance": 2587.63,
+          "elevation_gain": 36.0,
+          "moving_time": 1825.0
         }
       },
       "WeightTraining": {

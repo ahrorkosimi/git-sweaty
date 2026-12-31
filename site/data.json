@@ -36107,6 +36107,15 @@
       "type": "Run",
       "url": "https://intervals.icu/activities/i229970082",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 20,
+      "name": "Night Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://intervals.icu/activities/i230496955",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -67147,6 +67156,15 @@
           "distance": 350.22,
           "elevation_gain": 11.0,
           "moving_time": 263.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "i230496955"
+          ],
+          "count": 1,
+          "distance": 2587.63,
+          "elevation_gain": 36.0,
+          "moving_time": 1825.0
         }
       },
       "WeightTraining": {
@@ -67183,7 +67201,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T15:05:23.129008+00:00",
+  "generated_at": "2026-12-31T21:07:19.260454+00:00",
   "other_bucket": "OtherSports",
   "repo": "ahrorkosimi/git-sweaty",
   "source": "intervals",
